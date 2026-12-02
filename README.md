@@ -4,9 +4,9 @@
 
 Android DevKit 是面向 Windows 11 x64 的 Android 开发工作台，将 SDK、模拟器、真机、应用安装与调试工具集中在一个桌面应用中，可复用已有 Android SDK 和 AVD。
 
-[v0.11.0 发布说明](https://github.com/whoarei/android-devkit/releases/tag/v0.11.0) · [Windows x64 安装包](https://github.com/whoarei/android-devkit/releases/download/v0.11.0/AndroidDevKit-0.11.0-setup.exe) · [Windows x64 便携 ZIP](https://github.com/whoarei/android-devkit/releases/download/v0.11.0/AndroidDevKit-0.11.0-windows-x64.zip)
+[v0.11.1 发布说明](https://github.com/whoarei/android-devkit/releases/tag/v0.11.1) · [Windows x64 安装包](https://github.com/whoarei/android-devkit/releases/download/v0.11.1/AndroidDevKit-0.11.1-setup.exe) · [Windows x64 便携 ZIP](https://github.com/whoarei/android-devkit/releases/download/v0.11.1/AndroidDevKit-0.11.1-windows-x64.zip)
 
-本版新增独立实时日志页、双栏文件传输和设备工作台的 ADB 重启入口。应用启动、扫码和直连时会按需启动 ADB，启动失败会显示具体原因。
+本版修复主窗口移出屏幕后无法唤回的问题。托盘唤醒、再次启动和任务栏激活会检查窗口位置，并在需要时恢复有效布局。
 
 ## 软件特性
 

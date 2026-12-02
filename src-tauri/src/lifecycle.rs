@@ -55,11 +55,16 @@ fn window_error(e: impl std::fmt::Display) -> AppError {
 }
 pub fn show_window(h: &tauri::AppHandle) {
     if let Some(w) = h.get_webview_window("main") {
-        let _ = w.show();
-        if w.is_minimized().unwrap_or(false) {
-            let _ = w.unminimize();
+        #[cfg(windows)]
+        crate::window_state::show(w.as_ref().window());
+        #[cfg(not(windows))]
+        {
+            let _ = w.show();
+            if w.is_minimized().unwrap_or(false) {
+                let _ = w.unminimize();
+            }
+            let _ = w.set_focus();
         }
-        let _ = w.set_focus();
     }
 }
 

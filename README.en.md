@@ -4,9 +4,9 @@
 
 Android DevKit is an Android development workbench for Windows 11 x64. It brings SDK management, emulators, physical devices, app installation, and debugging tools into one desktop app, with support for existing Android SDKs and AVDs.
 
-[v0.11.0 release notes](https://github.com/whoarei/android-devkit/releases/tag/v0.11.0) · [Windows x64 installer](https://github.com/whoarei/android-devkit/releases/download/v0.11.0/AndroidDevKit-0.11.0-setup.exe) · [Windows x64 portable ZIP](https://github.com/whoarei/android-devkit/releases/download/v0.11.0/AndroidDevKit-0.11.0-windows-x64.zip)
+[v0.11.1 release notes](https://github.com/whoarei/android-devkit/releases/tag/v0.11.1) · [Windows x64 installer](https://github.com/whoarei/android-devkit/releases/download/v0.11.1/AndroidDevKit-0.11.1-setup.exe) · [Windows x64 portable ZIP](https://github.com/whoarei/android-devkit/releases/download/v0.11.1/AndroidDevKit-0.11.1-windows-x64.zip)
 
-This release adds a dedicated live logs page, side-by-side file transfer, and a shared ADB restart button in the device workbench. The app starts ADB as needed at launch and when pairing or connecting, and shows the reason if startup fails.
+This release fixes a window that could get stuck off-screen. Opening from the tray, relaunching, or activating the taskbar window now checks the window position and restores a usable layout when needed.
 
 ## Features
 
